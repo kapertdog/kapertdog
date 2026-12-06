@@ -1,39 +1,21 @@
-## Woof woof bark bark 👋
+###### woof woof bark bark 
 
-Weird sleepy queer polymorph on the internet 🦈  
-i do questionable art and code, very slow
+Natasha (she/her); a shark to know 🦈
+---
 
-😄 Pronouns: she / her / dog
+my stupid little organization: [strange dog's workshop](https://github.com/strange-dog-s-workshop)  
+my stupid little projects:
+* [discord/shrimp 🦐](https://github.com/kapertdog/shrimp): complicated pseudo-roles for discord
+* [waba 🔆](https://github.com/kapertdog/waba): brightness adjuster overcomplicated into automation tool
+* [steam install redirect](https://steam-install-redirect.github.io/): js redirector (use [steamre.direct](https://steamre.direct/) instead!)
 
-🔊 Speak: english / russian 
+I have some knowledge
+---
+| look i worked with   | ![wow so capable](https://skillicons.dev/icons?i=py,js,bash,godot,linux)  |
+| ---                  | :---: |
+| i think i can handle | ![My Skills](https://skillicons.dev/icons?i=html,qt,docker,regex,blender) |
+| these interest me    | ![My Skills](https://skillicons.dev/icons?i=rust,lua,cs,cpp,kotlin)  |
 
-🔭 Currently working on: [Waba 🔆](https://github.com/kapertdog/waba) and [Shrimp 🦐](https://github.com/kapertdog/shrimp)
-
-🐕‍🦺 Part of: [strange dog's workshop](https://github.com/strange-dog-s-workshop) (just my own little thing)
-
-📂 Worked on:
-
-~
-
-🌱 Currently tinkering with:
-
-[![My Skills](https://skillicons.dev/icons?i=py,js,nodejs,regex,bash,docker,blender,godot,figma,md,qt,linux)](https://skillicons.dev/)
-
-⏭ Maybe one day i'll touch those (again):
-
-[![My Skills](https://skillicons.dev/icons?i=cpp,arduino,rust,lua,ts,java,kotlin,cs,html,androidstudio)](https://skillicons.dev/)
-
-## Badges
+wow those are stats
+---
 [![wakatime](https://wakatime.com/badge/user/c953efa8-fc06-4e4c-8158-fcc289fcf2e6.svg)](https://wakatime.com/@c953efa8-fc06-4e4c-8158-fcc289fcf2e6)
-
-<!--
-**kapertdog/kapertdog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- ⚡ Fun fact: ...
--->
