@@ -1,6 +1,6 @@
 ###### woof woof bark bark 
 
-Natasha (she/her); a shark to know 🦈
+a shark to know 🦈
 ---
 
 my stupid little organization: [strange dog's workshop](https://github.com/strange-dog-s-workshop)  
@@ -9,7 +9,7 @@ my stupid little projects:
 * [waba 🔆](https://github.com/kapertdog/waba): brightness adjuster overcomplicated into automation tool
 * [steam install redirect](https://steam-install-redirect.github.io/): js redirector (use [steamre.direct](https://steamre.direct/) instead!)
 
-I have some knowledge
+i have some knowledge
 ---
 | look i worked with   | [![wow so capable](https://skillicons.dev/icons?i=py,js,bash,godot,linux)](https://skillicons.dev/)  |
 | ---                  | :---: |
