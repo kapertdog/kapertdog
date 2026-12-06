@@ -11,10 +11,10 @@ my stupid little projects:
 
 I have some knowledge
 ---
-| look i worked with   | ![wow so capable](https://skillicons.dev/icons?i=py,js,bash,godot,linux)  |
+| look i worked with   | [![wow so capable](https://skillicons.dev/icons?i=py,js,bash,godot,linux)](https://skillicons.dev/)  |
 | ---                  | :---: |
-| i think i can handle | ![My Skills](https://skillicons.dev/icons?i=html,qt,docker,regex,blender) |
-| these interest me    | ![My Skills](https://skillicons.dev/icons?i=rust,lua,cs,cpp,kotlin)  |
+| i think i can handle | [![My Skills](https://skillicons.dev/icons?i=html,qt,docker,regex,blender)](https://skillicons.dev/) |
+| these interest me    | [![My Skills](https://skillicons.dev/icons?i=rust,lua,cs,cpp,kotlin)](https://skillicons.dev/)  |
 
 wow those are stats
 ---
